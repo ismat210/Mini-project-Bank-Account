@@ -1,0 +1,7 @@
+Account Holder: Amir
+Account Number: 36168056
+Account Type: saving
+Initial Balance: 500
+Transaction History:
+2025-10-30 22:45:20 - Deposited: 400
+2025-10-30 22:45:20 - Withdrawn: 150

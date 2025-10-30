@@ -1,0 +1,7 @@
+Account Holder: Alice
+Account Number: 19249799
+Account Type: saving
+Initial Balance: 500
+Transaction History:
+2025-10-30 22:44:17 - Deposited: 200
+2025-10-30 22:44:17 - Withdrawn: 100
